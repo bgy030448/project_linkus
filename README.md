@@ -11,7 +11,7 @@
 
 | 기간 | 인원 | 내 역할 | 작업 기록 |
 |:---:|:---:|:---:|:---:|
-| 2026.06.08 – 07.02 · 4주 | 5인 (Front 2 · Back 2 · Lead 1) | **Frontend · 기획 · QA** | 커밋 78 · PR 78 · WBS 35건 |
+| 2026.06.08 – 07.02 · 4주 | 4인 (Front 2 · Back 1 · Lead 1) | **Frontend · 기획 · QA** | 커밋 78 · PR 78 · WBS 35건 |
 
 [👤 내가 맡은 일](#me) · [🎬 시연](#demo) · [01 개요](#overview) · [02 시스템](#system) · [03 구현](#impl) · [04 검증](#qa) · [05 회고](#retro) · [👥 팀](#team)
 
@@ -300,7 +300,7 @@ erDiagram
 <h2 align="center">👥 팀 구성 · 일정</h2>
 
 <p align="center">
-  <img src="docs/images/readme-team-mine.png" alt="팀 구성: 최진우(Lead), 백가연(Front·기획·QA, 나), 김수현(Front), 김창진(Back), 윤소미(Back)" width="100%">
+  <img src="docs/images/readme-team-mine.png" alt="팀 구성: 최진우(Lead), 백가연(Front·기획·QA, 나), 김수현(Front), 김창진(Back)" width="100%">
 </p>
 
 <p align="center">
